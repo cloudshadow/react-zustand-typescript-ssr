@@ -1,0 +1,5 @@
+# Copy to `.npmrc` (git-ignored) when you need internal packages such as
+# @iherb/as-core-ui, which live on the internal Harness registry.
+#
+# registry=https://pkg.harness.io/pkg/<ACCOUNT_ID>/npm-local/npm/
+# //pkg.harness.io/pkg/<ACCOUNT_ID>/npm-local/npm/:_authToken=${HARNESS_NPM_TOKEN}

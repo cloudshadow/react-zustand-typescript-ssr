@@ -1,0 +1,29 @@
+/*
+ * Global reset and document-level styles.
+ *
+ * D3'/D15: Linaria owns component styles. Truly global rules live here because
+ * a plain stylesheet is the clearest place for them -- no `:global()` escape
+ * hatches scattered through components.
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  font-family: FontBrandedPrimary, FontBrandedSecondary, FontBrandedFallback, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: rgb(25, 25, 25);
+  background-color: #fff;
+}
+
+/* Host footer is injected by the header scripts on mobile and starts hidden. */
+#footer:empty {
+  display: none;
+}
