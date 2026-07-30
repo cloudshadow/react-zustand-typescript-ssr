@@ -5,4 +5,5 @@ export default [
     index('routes/home.tsx'),
     route('info/example', 'routes/example.tsx'),
   ]),
+  route('*', 'routes/not-found.tsx'),
 ] satisfies RouteConfig;
